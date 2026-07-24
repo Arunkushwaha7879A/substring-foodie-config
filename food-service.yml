@@ -6,7 +6,7 @@ spring:
   datasource:
     url: jdbc:mysql://localhost:3306/jb2404?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
     username: root
-    password: "{cipher}418a807c3acb5b85eaddf35bd7446efa5807f8e414ae5a5dcf11d49509b6b448"
+    password: "{cipher}8d2762dbfba06ebfc025022b99385fb4b309ce9db896943a03eabdcc89f2bd23"
     driver-class-name: com.mysql.cj.jdbc.Driver
 
   jpa:
