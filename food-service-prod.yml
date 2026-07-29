@@ -16,7 +16,7 @@ spring:
 info:
   app:
     name: "FOOD-SERVICE"
-    description: "This is Food Service. Ready to serve users"
+    description: "This is Food Service. Ready to serve users !!!"
     version: "1.0 Under Production"
 
 eureka:
